@@ -221,9 +221,8 @@ def main():
                         bombs[m_idx] = None
                         bird.change_img(6, screen)  
                         score.score += 1
-        beams = [b for b in beams if b is not None]
+        beams = [b for b in beams if b is not None and check_bound(b.rct) == (True, True)]
         bombs = [bomb for bomb in bombs if bomb is not None]
-
         
         key_lst = pg.key.get_pressed()
         bird.update(key_lst, screen)
