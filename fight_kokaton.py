@@ -128,7 +128,7 @@ class Beam:
             screen.blit(self.img, self.rct) 
 
 
-
+#bomb機能の追加
 class Bomb:
     """
     爆弾に関するクラス
@@ -158,7 +158,7 @@ class Bomb:
             self.vy *= -1
         self.rct.move_ip(self.vx, self.vy)
         screen.blit(self.img, self.rct)
-
+#演習１
 class Score:
     """
     追加機能1：打ち落とした爆弾の数を表示するスコアクラス (p.38)
